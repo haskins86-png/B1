@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passaport d'anglès B1</title>
+<meta name="claude:search" content="An English course for Catalan speakers preparing the Cambridge B1 Preliminary (PET) exam. Sixteen units with grammar, vocabulary and exercises are collected as passport stamps, with a full mock exam, timed papers, writing correction, speaking practice and review of mistakes. Bright blue, yellow and coral, a sequel to a beginner travel English app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d3a9c">
+<meta name="apple-mobile-web-app-title" content="Anglès B1">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1430);--ink:light-dark(#0f1d3a,#edf2ff);--mut:light-dark(#4d5b78,#a9b6d6);--card:light-dark(#eef3fd,#13214a);--line:light-dark(#c9d5ee,#2f4479);--sky:light-dark(#1d63ed,#163a8c);--lk:light-dark(#1552cc,#8db4ff);--deep:#0d3a9c;--sun:#ffc83a;--coral:#d63a2c;--ok:light-dark(#0b7a5a,#4fd6a8);--bad:light-dark(#c4333a,#ff8b8b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:27px;margin:30px 0 12px}h3{font-size:20px}h4{font-size:20px;margin:0 0 8px}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;justify-content:center;gap:4px;padding:6px 8px}
+nav a{color:#fff;text-decoration:none;font-weight:800;padding:9px 13px;border-radius:99px;min-height:44px}
+nav a.on{background:var(--sun);color:#3a2600}
+.hero{background:var(--sky);color:#fff;padding:26px max(16px,4vw) 34px}
+.in{max-width:1000px;margin:auto}.hero p{max-width:60ch;margin:10px 0 0}
+.band{padding:6px max(16px,4vw) 70px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border:0;border-radius:14px;background:var(--coral);color:#fff;font-weight:800;text-decoration:none}
+.btn.g{background:var(--card);color:var(--ink);border:2px solid var(--line)}.btn.s{background:var(--sun);color:#3a2600}.btn:disabled{opacity:.5}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:center}
+.stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:18px 10px;margin-top:22px}
+.stamp{color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:15px;line-height:1.25}
+.stamp i{display:grid;place-items:center;width:92px;height:92px;margin:0 auto 8px;border-radius:50%;border:3px dashed rgba(255,255,255,.6);font:600 32px Fredoka,sans-serif}
+.stamp.ok i{background:var(--sun);color:#3a2600;border:3px solid #fff;outline:3px solid var(--sun);transform:rotate(-9deg)}
+.stamp.ok:nth-child(even) i{transform:rotate(7deg)}.stamp.try i{border-style:solid;background:rgba(255,255,255,.18)}.stamp small{display:block;font-weight:600;font-size:13px}
+.box{background:var(--card);border-radius:18px;padding:16px 18px;margin:14px 0}.box p{margin:6px 0}
+.warn{background:var(--sun);color:#2c1d00}.warn s{opacity:.75}
+.list{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.it{display:block;width:100%;text-align:left;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px}
+.it b{display:block;font:600 19px Fredoka,sans-serif}.it span{color:var(--mut);font-size:15px}
+.voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.voc button{text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 13px;min-height:54px}.voc b{display:block}.voc span{color:var(--mut);font-size:15px}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}.q>p{margin:0 0 10px;font-weight:700}
+.msg{background:var(--card);border-radius:12px;padding:12px 14px;white-space:pre-line;margin-bottom:10px;font-weight:400}
+.o{display:block;width:100%;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:13px;padding:10px 14px;margin:7px 0;min-height:48px}
+.o.sel{border-color:var(--lk);background:var(--card);font-weight:700}
+.o.r,.r input,input.r,select.r{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--bg))}.o.w,input.w,select.w{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--bg))}
+input[type=text],input[type=date],textarea,select{width:100%;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px;font:17px Nunito,sans-serif}
+textarea{min-height:220px;line-height:1.5}
+.gap{display:inline-block;width:auto!important;max-width:100%;min-height:40px!important;padding:3px 8px!important;margin:3px 2px;vertical-align:middle}input.gap{width:150px!important}
+.txt{background:var(--card);border-radius:18px;padding:18px;line-height:1.75}.txt p{margin:0 0 12px}
+.ex{font-size:16px;margin:8px 0 0;color:var(--mut)}.okc{color:var(--ok)}.badc{color:var(--bad)}
+.time{position:sticky;top:56px;z-index:4;background:var(--ink);color:var(--bg);font-weight:800;text-align:center;padding:7px;border-radius:0 0 12px 12px}
+.big{font:600 46px/1.1 Fredoka,sans-serif}
+.bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--lk)}
+.chat{display:grid;gap:10px}.chat div{padding:10px 14px;border-radius:16px;max-width:88%}.chat .a{background:var(--sky);color:#fff}.chat .u{background:var(--card);justify-self:end}
+.mut{color:var(--mut)}a{color:var(--lk)}
+</style>
+</head>
+<body>
+<nav><a href="#curs">Curs</a><a href="#examen">Examen</a><a href="#repas">Repàs</a><a href="#pla">Pla</a></nav>
+<main id="v"><section class="hero"><div class="in"><h1>Passaport d'anglès B1</h1><p>Carregant el curs…</p></div></section></main>
+<script src="units.js"></script>
+<script src="exam.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body>
+</html>
